@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abu Bakkor Siddik | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fefdf8;
+    }
+
+    /* ===== Navbar ===== */
+    .navbar {
+      background: #343a40;
+      transition: all 0.4s ease;
+    }
+
+    .navbar .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      margin: 0 8px;
+      position: relative;
+    }
+
+    .navbar .nav-link::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: #ffc107;
+      transition: all 0.3s;
+    }
+
+    .navbar .nav-link:hover::after,
+    .navbar .nav-link.active::after {
+      width: 100%;
+    }
+
+    header {
+      padding-top: 75px;
+    }
+
+    /* ===== Home ===== */
+    #home {
+      background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    #home h1 span {
+      color: #ffc107;
+    }
+
+    #home a.btn {
+      background: #ffc107;
+      color: #000;
+      font-weight: 600;
+      border: none;
+      transition: 0.3s;
+    }
+
+    #home a.btn:hover {
+      background: #e0a800;
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 80px 0;
+      transition: background 0.5s;
+    }
+
+    section:hover {
+      background-color: rgba(255, 193, 7, 0.05);
+    }
+
+    .section-title {
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+    }
+
+    /* ===== About ===== */
+    #about img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid #ffc107;
+      object-fit: cover;
+    }
+
+    /* ===== Skills ===== */
+    .skill-btn {
+      background: #ffc107;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 30px;
+      margin: 10px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .skill-btn:hover {
+      background: #e0a800;
+      transform: scale(1.05);
+    }
+
+    /* ===== Services ===== */
+    .card {
+      border: none;
+      transition: 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    /* ===== Work Section ===== */
+    #work img {
+      border-radius: 10px;
+      transition: 0.4s;
+    }
+
+    #work img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    }
+
+    /* ===== Clients ===== */
+    #clients img {
+      border-radius: 50%;
+      border: 3px solid #ffc107;
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="#home">Abu Bakkor Siddik</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="navbarNav" class="collapse navbar-collapse justify-content-end">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+          <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="#work" class="nav-link">Work</a></li>
+          <li class="nav-item"><a href="#clients" class="nav-link">Clients</a></li>
+          <li class="nav-item"><a href="#team" class="nav-link">Team</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header></header>
+
+  <!-- ===== Home ===== -->
+  <section id="home">
+    <div class="container">
+      <h1 class="display-4 fw-bold">I'm <span>Abu Bakkor Siddik</span></h1>
+      <p class="lead">Web Designer & Developer | SEO Expert | WordPress Theme Developer</p>
+      <a href="#about" class="btn btn-lg mt-3">Explore More</a>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="text-center">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <img src="image/Abu bakkor siddik.jpg " alt="Abu Bakkor Siddik">
+      <p class="mt-4 w-75 mx-auto">
+        Hello! I'm <strong>Abu Bakkor Siddik</strong>, a passionate Web Designer, Developer, SEO Expert, and WordPress Theme Developer.  
+        I love creating visually appealing and high-performing websites that bring real results for clients.  
+        "May there be no lack of anything. The time is most suitable for this."
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="bg-light text-center">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <button class="skill-btn" data-skill="HTML5, CSS3, JavaScript, Bootstrap">Web Design</button>
+      <button class="skill-btn" data-skill="WordPress Theme Development, PHP, Plugins">WordPress</button>
+      <button class="skill-btn" data-skill="SEO On-Page, Off-Page, Analytics">SEO Expert</button>
+    </div>
+  </section>
+
+  <!-- ===== Education ===== -->
+  <section id="education" class="text-center">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <p>I completed a <strong>Diploma in Computer Science and Technology</strong> at <strong>Bogura Polytechnic Institute</strong>.  
+      My studies provided me with deep knowledge of programming, database systems, and digital marketing.</p>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services" class="bg-light text-center">
+    <div class="container">
+      <h2 class="section-title">My Services</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card p-4">
+            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" width="60" class="mx-auto mb-3">
+            <h5>Web Design & Development</h5>
+            <p>Creating modern, responsive, and high-performing websites using the latest technologies.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card p-4">
+            <img src="https://cdn-icons-png.flaticon.com/512/2821/2821637.png" width="60" class="mx-auto mb-3">
+            <h5>SEO Optimization</h5>
+            <p>Boost your website’s ranking and visibility with result-driven SEO strategies.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card p-4">
+            <img src="https://cdn-icons-png.flaticon.com/512/528/528260.png" width="60" class="mx-auto mb-3">
+            <h5>WordPress Theme Development</h5>
+            <p>Developing custom WordPress themes that match your brand and functionality needs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Work ===== -->
+  <section id="work" class="text-center">
+    <div class="container">
+      <h2 class="section-title">My Work</h2>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="card border-0 shadow-sm">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfGsSX-YC2KMcTrFHHJyOvSWwhrq2QUQYkN_CYPCqA9sBv8xvYypy9jMRXyIufyGNosK4&usqp=CAU" class="card-img-top rounded" alt="Project 1">
+            <div class="card-body">
+              <h6 class="fw-bold">Portfolio Website</h6>
+              <p class="small text-muted">HTML, CSS, JS, Bootstrap</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card border-0 shadow-sm">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-dQ21IrhTMANOnvuQFpjiuuAWXfpwRJ76xzYMcaqKQB7s8cbU56bdcjfZBPUQKbS8XIE&usqp=CAU" class="card-img-top rounded" alt="Project 2">
+            <div class="card-body">
+              <h6 class="fw-bold">Business Landing Page</h6>
+              <p class="small text-muted">Responsive & SEO optimized</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" class="card-img-top rounded" alt="Project 3">
+            <div class="card-body">
+              <h6 class="fw-bold">WordPress Theme</h6>
+              <p class="small text-muted">Custom WordPress Development</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card border-0 shadow-sm">
+            <img src="https://www.firefly.cloud/wp-content/uploads/2025/04/CLCS1-scaled.jpg" alt="Project 4">
+            <div class="card-body">
+              <h6 class="fw-bold">E-Commerce Website</h6>
+              <p class="small text-muted">Full dynamic shop with cart</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Clients ===== -->
+  <section id="clients" class="bg-light text-center">
+    <div class="container">
+      <h2 class="section-title">What My Clients Say</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="">
+          <p class="mt-3">"Abu Bakkor is a talented developer. My website looks amazing now!"</p>
+          <h6>- Robert Khan</h6>
+        </div>
+        <div class="col-md-4">
+          <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="">
+          <p class="mt-3">"Outstanding SEO service, my traffic doubled in weeks!"</p>
+          <h6>- James Anderson</h6>
+        </div>
+        <div class="col-md-4">
+          <img src="https://randomuser.me/api/portraits/men/29.jpg" alt="">
+          <p class="mt-3">"Professional and creative, highly recommend for WordPress projects."</p>
+          <h6>- Michael Smith</h6>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Team ===== -->
+  <section id="team" class="text-center">
+    <div class="container">
+      <h2 class="section-title">My Team</h2>
+      <div class="row">
+        <div class="col-md-3"><img src="image/ta.jpg" class="rounded-circle mb-3" width="120"><h5>Tahmed Chaudhory</h5><p>Web Developer & Designer</p></div>
+        <div class="col-md-3"><img src="image/jo.jpg" class="rounded-circle mb-3" width="120"><h5>Jubayer Abdulla</h5><p>Graphic Designer</p></div>
+        <div class="col-md-3"><img src="image/ra.jpg" class="rounded-circle mb-3" width="120"><h5>Rahad Mondol</h5><p>Frontend Developer</p></div>
+        <div class="col-md-3"><img src="image/abdur-rohim.jpg" class="rounded-circle mb-3" width="120"><h5>Abdur Rohim</h5><p>Web & UI Designer</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="bg-light text-center">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <form class="mx-auto w-75">
+        <input type="text" class="form-control mb-3" placeholder="Your Name" required>
+        <input type="email" class="form-control mb-3" placeholder="Your Email" required>
+        <textarea class="form-control mb-3" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-warning">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="text-center">
+    <p>© 2025 Abu Bakkor Siddik | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Skill popup
+    document.querySelectorAll('.skill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        alert("Skills: " + btn.dataset.skill);
+      });
+    });
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll(".nav-link");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        if (pageYOffset >= sectionTop) {
+          current = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href").includes(current)) {
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
